@@ -55,6 +55,14 @@
       "name": "Projects",
       "items": [
         {
+          "name": "macOS Kernel Vulnerability Research",
+          "contents": [
+            "Researching XNU and system-level protections"
+          ],
+          "period": "Sep 2026 – Present",
+          "resume": true
+        },
+        {
           "name": "[Haetae](https://github.com/sangwon090/haetae)",
           "inlineDescription": "A functional DSL for heterogeneous computing",
           "contents": [

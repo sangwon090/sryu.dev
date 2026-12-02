@@ -55,14 +55,6 @@
       "name": "프로젝트",
       "items": [
         {
-          "name": "macOS 커널 취약점 분석",
-          "contents": [
-            "XNU 및 시스템 레벨 보호기법 연구 중"
-          ],
-          "period": "2026. 9. – 현재",
-          "resume": true
-        },
-        {
           "name": "[Haetae](https://github.com/sangwon090/haetae)",
           "inlineDescription": "이기종 컴퓨팅을 위한 함수형 프로그래밍 언어",
           "contents": [

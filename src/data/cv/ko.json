@@ -92,7 +92,7 @@
         },
         {
           "name": "iree",
-          "inlineDescription": "CVE Requested · 7.8 High Estimated (v3.1)",
+          "inlineDescription": "CVE Requested · CVE Pending · 7.8 High (Estimated, v3.1)",
           "contents": [
             "OOB Read/Write로 인한 Arbitrary Code Execution",
             "GitHub Security Advisory: [GHSA-xpvm-cjc3-wrmx](https://github.com/iree-org/iree/security/advisories/GHSA-xpvm-cjc3-wrmx)"
@@ -180,20 +180,19 @@
           "name": "국방창업경진대회 – 도전상",
           "resumeName": "국방창업경진대회",
           "description": "팀: ArchiFlow, 국방전직교육원장상",
-          "period": "2025. 9.",
-          "resume": true
+          "period": "2025. 9."
         },
         {
           "name": "2025 사이버공격방어대회(CCE) – 공공부문 4위",
           "description": "팀: 곤운",
-          "period": "2025. 9."
+          "period": "2025. 9.",
+          "resume": true
         },
         {
           "name": "공군창업경진대회 – 장려상",
           "resumeName": "공군창업경진대회",
           "description": "팀: ArchiFlow, 공군인사참모부장상",
-          "period": "2025. 6.",
-          "resume": true
+          "period": "2025. 6."
         },
         {
           "name": "2025 핵테온 세종 – 26위",
@@ -247,7 +246,8 @@
             "피해 가능성이 있는 애플리케이션 범위를 식별하고 추가 침해 가능성 평가",
             "취약점 완화, 계정 초기화, 로그 보존, KISA 신고 등 후속 조치 사항 제안"
           ],
-          "period": "2026. 4."
+          "period": "2026. 4.",
+          "resume": true
         },
         {
           "name": "한양공업고등학교 컴퓨터네트워크과 보조강사",
@@ -282,14 +282,14 @@
         {
           "name": "TOEIC – 960점",
           "description": "한국 TOEIC 위원회",
-          "period": "2024. 2."
+          "period": "2024. 2.",
+          "resume": true
         },
         {
           "name": "TOPCIT – 688점 (수준4)",
           "resumeName": "TOPCIT – 수준4 (688점)",
           "description": "정보통신기획평가원",
-          "period": "2023. 10.",
-          "resume": true
+          "period": "2023. 10."
         }
       ]
     }

@@ -92,7 +92,7 @@
         },
         {
           "name": "iree",
-          "inlineDescription": "CVE Requested · 7.8 High Estimated (v3.1)",
+          "inlineDescription": "CVE Pending · 7.8 High (Estimated, v3.1)",
           "contents": [
             "Arbitrary Code Execution via OOB Read/Write",
             "GitHub Security Advisory: [GHSA-xpvm-cjc3-wrmx](https://github.com/iree-org/iree/security/advisories/GHSA-xpvm-cjc3-wrmx)"
@@ -207,15 +207,15 @@
             "Team: ArchiFlow",
             "Awarded by the Director of the Military Outplace Training Institute"
           ],
-          "period": "Sep 2025",
-          "resume": true
+          "period": "Sep 2025"
         },
         {
           "name": "Cyber Conflict Exercise 2025 – 4th Place (Public Sector Division)",
           "contents": [
             "Team: 곤운"
           ],
-          "period": "Sep 2025"
+          "period": "Sep 2025",
+          "resume": true
         },
         {
           "name": "Air Force Startup Contest – Merit Award",
@@ -224,8 +224,7 @@
             "Team: ArchiFlow",
             "Awarded by the Republic of Korea Air Force Deputy Chief of Staff for Personnel"
           ],
-          "period": "Jun 2025",
-          "resume": true
+          "period": "Jun 2025"
         },
         {
           "name": "2025 HackTheon Sejong – 26th Place",
@@ -296,7 +295,8 @@
             "Identified potentially affected applications and assessed risk of further compromise",
             "Proposed follow-up actions including vulnerability mitigation, account resets, log preservation, and KISA reporting"
           ],
-          "period": "Apr 2026"
+          "period": "Apr 2026",
+          "resume": true
         },
         {
           "name": "Assistant Instructor, Computer Networking Department at Hanyang Technical High School",
@@ -331,13 +331,13 @@
         {
           "name": "TOEIC – Score: 960",
           "description": "Korea TOEIC Committee",
-          "period": "Feb 2024"
+          "period": "Feb 2024",
+          "resume": true
         },
         {
           "name": "TOPCIT – Level 4 (Score: 688)",
           "description": "Institute of Information & Communications Technology Planning & Evaluation (IITP)",
-          "period": "Oct 2023",
-          "resume": true
+          "period": "Oct 2023"
         }
       ]
     }

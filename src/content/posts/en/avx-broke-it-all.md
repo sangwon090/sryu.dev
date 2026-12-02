@@ -159,3 +159,13 @@ Looking at sections `6.5.2.2 Function calls` and `7.15.1 Variable argument list 
 
 # 🚧 Work in Progress...
 I'll finish this post soon!
+
+---
+
+Update (Dec 3, 2026)
+
+Three years have passed since I first wrote this post. Caught up in the rush of life, I ended up leaving it unfinished and untouched. I recently noticed an error in this write-up, so I wanted to leave a quick note to set the record straight.
+
+When I originally found this bug, seeing the output change depending on whether AVX was enabled led me to assume it stemmed from behavioral differences in the instructions themselves. Upon revisiting it, however, I confirmed that during the initialization phase before main even runs, ifunc alters the execution flow—causing the referenced memory region to be zeroed out and ultimately changing the result.
+
+Three years ago, even though my skills fell short of nailing the exact root cause, I had a blast diving in headfirst and pouring hours into the analysis. These days, leveraging LLMs brings better results, yet it feels a bit harder to capture that same sense of fun. It makes me want to aim higher and keep chasing that thrill by tackling tougher, trickier targets that remain a true challenge even with LLMs.

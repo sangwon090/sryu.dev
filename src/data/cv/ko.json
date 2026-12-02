@@ -92,7 +92,7 @@
         },
         {
           "name": "iree",
-          "inlineDescription": "CVE Requested · CVE Pending · 7.8 High (Estimated, v3.1)",
+          "inlineDescription": "CVE Pending · 7.8 High (Estimated, v3.1)",
           "contents": [
             "OOB Read/Write로 인한 Arbitrary Code Execution",
             "GitHub Security Advisory: [GHSA-xpvm-cjc3-wrmx](https://github.com/iree-org/iree/security/advisories/GHSA-xpvm-cjc3-wrmx)"
@@ -263,31 +263,31 @@
       "items": [
         {
           "name": "정보보안산업기사",
-          "description": "한국방송통신전파진흥원",
+          "inlineDescription": "한국방송통신전파진흥원",
           "period": "2025. 12.",
           "resume": true
         },
         {
           "name": "정보처리산업기사",
-          "description": "한국산업인력공단",
+          "inlineDescription": "한국산업인력공단",
           "period": "2025. 12.",
           "resume": true
         },
         {
           "name": "SQL 개발자",
-          "description": "한국데이터산업진흥원",
+          "inlineDescription": "한국데이터산업진흥원",
           "period": "2024. 4."
         },
         {
           "name": "TOEIC – 960점",
-          "description": "한국 TOEIC 위원회",
+          "inlineDescription": "한국 TOEIC 위원회",
           "period": "2024. 2.",
           "resume": true
         },
         {
           "name": "TOPCIT – 688점 (수준4)",
           "resumeName": "TOPCIT – 수준4 (688점)",
-          "description": "정보통신기획평가원",
+          "inlineDescription": "정보통신기획평가원",
           "period": "2023. 10."
         }
       ]

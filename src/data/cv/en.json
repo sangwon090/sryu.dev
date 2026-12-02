@@ -89,8 +89,17 @@
       "name": "Vulnerability Disclosure",
       "items": [
         {
+          "name": "Apple",
+          "contents:": [
+            "Vulnerabilities in the XNU Kernel and macOS Userland",
+            "To be disclosed"
+          ],
+          "period": "Sep 2026 – Dec 2026",
+          "resume": true
+        },
+        {
           "name": "iree",
-          "inlineDescription": "CVE Pending · 7.8 High Estimated (v3.1)",
+          "inlineDescription": "CVE Requested · 7.8 High Estimated (v3.1)",
           "contents": [
             "Arbitrary Code Execution via OOB Read/Write",
             "GitHub Security Advisory: [GHSA-xpvm-cjc3-wrmx](https://github.com/iree-org/iree/security/advisories/GHSA-xpvm-cjc3-wrmx)"

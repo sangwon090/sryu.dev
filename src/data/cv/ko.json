@@ -89,8 +89,17 @@
       "name": "취약점 제보",
       "items": [
         {
+          "name": "Apple",
+          "contents:": [
+            "XNU 커널 및 macOS 유저랜드 취약점",
+            "추후 공개 예정"
+          ],
+          "period": "2026. 9. – 2026. 12.",
+          "resume": true
+        },
+        {
           "name": "iree",
-          "inlineDescription": "CVE Pending · 7.8 High Estimated (v3.1)",
+          "inlineDescription": "CVE Requested · 7.8 High Estimated (v3.1)",
           "contents": [
             "OOB Read/Write로 인한 Arbitrary Code Execution",
             "GitHub Security Advisory: [GHSA-xpvm-cjc3-wrmx](https://github.com/iree-org/iree/security/advisories/GHSA-xpvm-cjc3-wrmx)"

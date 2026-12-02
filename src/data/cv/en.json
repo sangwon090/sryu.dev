@@ -90,6 +90,7 @@
       "items": [
         {
           "name": "Apple",
+          "inlineDescription": "",
           "contents:": [
             "Vulnerabilities in the XNU Kernel and macOS Userland",
             "To be disclosed"

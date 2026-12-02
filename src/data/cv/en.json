@@ -292,8 +292,7 @@
           "name": "Incident Analysis and Response Support for a Nonprofit Organization",
           "contents": [
             "Analyzed logs and system artifacts to identify attack vectors and incident timeline",
-            "Identified potentially affected applications and assessed risk of further compromise",
-            "Proposed follow-up actions including vulnerability mitigation, account resets, log preservation, and KISA reporting"
+            "Assessed the impact scope and recommended remediation steps, including log preservation and KISA reporting"
           ],
           "period": "Apr 2026",
           "resume": true

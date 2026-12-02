@@ -82,8 +82,8 @@
       "items": [
         {
           "name": "Apple",
-          "inlineDescription": "",
-          "contents:": [
+          "inlineDescription": "Confidential",
+          "contents": [
             "XNU 커널 및 macOS 유저랜드 취약점",
             "추후 공개 예정"
           ],

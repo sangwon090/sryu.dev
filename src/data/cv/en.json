@@ -82,8 +82,8 @@
       "items": [
         {
           "name": "Apple",
-          "inlineDescription": "",
-          "contents:": [
+          "inlineDescription": "Confidential",
+          "contents": [
             "Vulnerabilities in the XNU Kernel and macOS Userland",
             "To be disclosed"
           ],

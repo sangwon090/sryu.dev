@@ -23,10 +23,10 @@
       "name": "Experience",
       "items": [
         {
-          "name": "KISA BoB 15th",
+          "name": "KISA BoB 15th – Vulnerability Research Track",
           "contents": [
-            "Track: Vulnerability Research",
-            "Conducting macOS vulnerability research as part of Team PAC"
+            "Team: PAC(Pwn Apple Core)",
+            "Conducting macOS vulnerability research"
           ],
           "period": "Jul 2026 – Present",
           "resume": true

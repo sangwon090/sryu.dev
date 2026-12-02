@@ -89,6 +89,16 @@
       "name": "취약점 제보",
       "items": [
         {
+          "name": "iree",
+          "inlineDescription": "CVE Pending · 7.8 High Estimated (v3.1)",
+          "contents": [
+            "OOB Read/Write로 인한 Arbitrary Code Execution",
+            "GitHub Security Advisory: [GHSA-xpvm-cjc3-wrmx](https://github.com/iree-org/iree/security/advisories/GHSA-xpvm-cjc3-wrmx)"
+          ],
+          "period": "2026. 11.",
+          "resume": true
+        },
+        {
           "name": "LizardByte/Sunshine",
           "inlineDescription": "CVE-2026-32253 · 9.8 Critical (v3.1)",
           "contents": [

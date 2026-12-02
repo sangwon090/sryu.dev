@@ -89,6 +89,17 @@
       "name": "Vulnerability Disclosure",
       "items": [
         {
+          {
+            "name": "iree",
+            "inlineDescription": "CVE Pending · 7.8 High Estimated (v3.1)",
+            "contents": [
+              "Arbitrary Code Execution via OOB Read/Write",
+              "GitHub Security Advisory: [GHSA-xpvm-cjc3-wrmx](https://github.com/iree-org/iree/security/advisories/GHSA-xpvm-cjc3-wrmx)"
+            ],
+            "period": "Nov 2026",
+            "resume": true
+          },
+          {
           "name": "LizardByte/Sunshine",
           "inlineDescription": "CVE-2026-32253 · 9.8 Critical (v3.1)",
           "contents": [
